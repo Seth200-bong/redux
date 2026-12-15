@@ -16,7 +16,7 @@ export default async function ProductPage() {
   return (
     <section className='grid container mx-auto p-4 grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-4 '>
 
-      <Link href={'/cart'}> Cart </Link>
+      <Link href={'/cart'} > Cart </Link>
 
       {
         data?.map(({ images, title, price, category, id }) => (
